@@ -1,0 +1,642 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\products\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\products\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\news\\partial_news_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\news\\partial_news_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\shoppingcart\\partial_checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\shoppingcart\\partial_checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\shoppingcart\\partital_item_cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\shoppingcart\\partital_item_cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\views\\order\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\views\\order\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\migrations\\202512281338267_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\migrations\\202512281338267_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\views\\menu\\_menutop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\menu\\_menutop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\controllers\\productcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\productcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\models\\ef\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\models\\ef\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|c:\\users\\admin\\source\\repos\\coffeeweb\\coffeeweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\areas\\admin\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\areas\\admin\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\areas\\admin\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\areas\\admin\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\views\\aboutus\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\coffeeweb\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7B13C6-DE20-4850-8DDD-94F5F028F019}|CoffeeWeb\\CoffeeWeb.csproj|solutionrelative:coffeeweb\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Products\\Detail.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Products\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Products\\Detail.cshtml*",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Products\\Detail.cshtml*",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T15:01:09.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Partial_News_Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Partial_News_Home.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\News\\Partial_News_Home.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Partial_News_Home.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\News\\Partial_News_Home.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:44:45.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:44:27.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:44:09.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:39:57.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Details.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\News\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Details.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\News\\Details.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAF4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:36:58.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "View.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Order\\View.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Views\\Order\\View.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Order\\View.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Views\\Order\\View.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:16:55.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:16:34.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Partial_Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\Partial_Checkout.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Shoppingcart\\Partial_Checkout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\Partial_Checkout.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Shoppingcart\\Partial_Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:15:42.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Partital_Item_Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\Partital_Item_Cart.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Shoppingcart\\Partital_Item_Cart.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\Partital_Item_Cart.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Shoppingcart\\Partital_Item_Cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:15:34.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CheckOut.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\CheckOut.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Shoppingcart\\CheckOut.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Shoppingcart\\CheckOut.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Shoppingcart\\CheckOut.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T14:15:03.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShoppingCartController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\ShoppingCartController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Controllers\\ShoppingCartController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\ShoppingCartController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Controllers\\ShoppingCartController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:14:33.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "202512281338267_initial.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Migrations\\202512281338267_initial.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Migrations\\202512281338267_initial.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Migrations\\202512281338267_initial.cs",
+              "RelativeToolTip": "CoffeeWeb\\Migrations\\202512281338267_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:38:29.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_MenuTop.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Menu\\_MenuTop.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Menu\\_MenuTop.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Menu\\_MenuTop.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Menu\\_MenuTop.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T13:32:44.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:29:14.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\ProductCategoryController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\ProductCategoryController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\ProductCategoryController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\ProductCategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:29:13.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:19:09.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Product.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\Product.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Product.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\Product.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAywCYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:13:47.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\ProductImage.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\ProductImage.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:13:46.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductCategory.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\ProductCategory.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\ProductCategory.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\ProductCategory.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\ProductCategory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:13:33.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Aboutus.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Aboutus.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\Aboutus.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Aboutus.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\Aboutus.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:13:09.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Category.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\Category.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Category.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:55.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Enum.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\Enum.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Enum.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:53.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\News.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\News.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\News.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\News.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:46.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\OrderDetail.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\OrderDetail.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:30.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Order.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Models\\EF\\Order.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Models\\EF\\Order.cs",
+              "RelativeToolTip": "CoffeeWeb\\Models\\EF\\Order.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:26.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:13.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:45:48.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:45:20.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA5wDcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:45:16.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Aboutus\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Views\\Aboutus\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Views\\Aboutus\\Index.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Views\\Aboutus\\Index.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAIIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:39:53.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AboutusController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\AboutusController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Areas\\Admin\\Controllers\\AboutusController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Areas\\Admin\\Controllers\\AboutusController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Areas\\Admin\\Controllers\\AboutusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:39:47.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "CoffeeWeb\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:20:25.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\News\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\News\\Index.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\News\\Index.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwGQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:20:09.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Aboutus\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Views\\Aboutus\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Views\\Aboutus\\Index.cshtml",
+              "RelativeToolTip": "CoffeeWeb\\Views\\Aboutus\\Index.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAH0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:20:03.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:19:15.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AboutusController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\AboutusController.cs",
+              "RelativeDocumentMoniker": "CoffeeWeb\\Controllers\\AboutusController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CoffeeWeb\\CoffeeWeb\\Controllers\\AboutusController.cs",
+              "RelativeToolTip": "CoffeeWeb\\Controllers\\AboutusController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:19:13.768Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
