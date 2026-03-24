@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MotorcycleWeb",
+    "\\MotorcycleWeb\\MotorcycleWeb",
+    "\\MotorcycleWeb\\MotorcycleWeb\\App_Start",
+    "\\MotorcycleWeb\\MotorcycleWeb\\Areas",
+    "\\MotorcycleWeb\\MotorcycleWeb\\Areas\\Admin\\Controllers",
+    "\\MotorcycleWeb\\MotorcycleWeb\\Areas\\Admin\\Views"
+  ],
+  "SelectedNode": "\\MotorcycleWeb\\MotorcycleWeb\\Areas\\Admin",
+  "PreviewInSolutionExplorer": false
+}
